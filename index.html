@@ -48,9 +48,31 @@ footer{background:var(--green);color:#f8e4ec;text-align:center;padding:32px 20px
 .notice{background:#fff0d6;border-left:4px solid var(--gold);padding:12px;margin-top:16px;font-size:.9rem}
 @media(max-width:800px){.hero-inner{grid-template-columns:1fr}.hero-copy{text-align:center}.hero-copy p{margin-inline:auto}.navlinks{display:none;position:absolute;top:64px;left:0;right:0;background:var(--green);padding:18px;flex-direction:column;border-bottom:1px solid var(--gold)}.navlinks.show{display:flex}.menu-btn{display:block}.brand{margin-right:auto}.login-btn{padding:9px 12px;font-size:.82rem}.slide img{height:330px}.gallery-strip{grid-template-columns:repeat(2,1fr)}.gallery-strip img{height:170px}}
 @media(max-width:520px){.hero{padding:28px 14px 36px}.nav{padding:10px 14px}.brand{font-size:.9rem}.hero-inner{gap:20px}h1{font-size:3.6rem}.slide img{height:270px}.cards{grid-template-columns:1fr 1fr;gap:11px}.card{padding:19px 12px}.card p{font-size:.9rem}.section{padding:42px 15px}.gallery-strip img{height:135px}.timebox{min-width:65px}.reunion{padding:28px 12px}}
+
+/* Refined pearl and ivy details */
+.skip-link{position:absolute;left:12px;top:-60px;z-index:100;background:#fff;color:var(--green);padding:10px 14px;border:2px solid var(--gold);border-radius:8px}
+.skip-link:focus{top:10px}
+.hero{isolation:isolate}
+.hero:before,.hero:after{z-index:-1}
+.hero-inner{position:relative}
+.hero-copy:after{content:"✧  ❧  •  ❧  ✧";display:block;margin-top:22px;color:#b58a2d;letter-spacing:.28em;font-size:1.05rem;text-shadow:0 1px 0 #fff}
+.slider{position:relative}
+.slider:before{content:"";position:absolute;inset:3px;pointer-events:none;border:1px solid #f5e4b7;border-radius:17px;z-index:2}
+.story{position:relative;overflow:hidden}
+.story:before,.story:after{content:"❧";position:absolute;color:#0b654022;font-size:clamp(5rem,12vw,10rem);line-height:1;pointer-events:none}
+.story:before{left:-12px;top:10px;transform:rotate(-25deg)}
+.story:after{right:-12px;bottom:0;transform:rotate(155deg)}
+.pearl-divider{display:flex;justify-content:center;gap:8px;margin:18px auto 0}
+.pearl-divider span{width:9px;height:9px;border-radius:50%;background:radial-gradient(circle at 30% 25%,#fff 0 18%,#f7edf0 35%,#c9aeb8 100%);box-shadow:0 1px 3px #6d4a5555}
+.section-heading h2{text-wrap:balance}
+a:focus-visible,button:focus-visible{outline:3px solid var(--gold2);outline-offset:3px}
+.modal-panel .notice{line-height:1.55}
+@media(max-width:800px){.hero-copy:after{margin-top:16px}.story:before{left:-30px}.story:after{right:-30px}}
+
 </style>
 </head>
 <body>
+<a class="skip-link" href="#home">Skip to main content</a>
 <header class="topbar">
   <nav class="nav">
     <button class="menu-btn" id="menuBtn" aria-label="Open navigation">☰</button>
@@ -97,20 +119,20 @@ footer{background:var(--green);color:#f8e4ec;text-align:center;padding:32px 20px
     <div class="timebox"><strong id="minutes">—</strong><span>Minutes</span></div>
     <div class="timebox"><strong id="seconds">—</strong><span>Seconds</span></div>
   </div>
-  <p>JUNE 17–20, 2027</p>
+  <p>THURSDAY, AUGUST 12 – SUNDAY, AUGUST 15, 2027</p>
   <a class="btn" href="#details">Reunion Details&nbsp; →</a>
 </section>
 
 <section class="section story" id="story">
  <div class="story-inner">
-  <div class="section-heading"><h2>Our Story</h2><p>Rooted in sisterhood. Growing through the years.</p></div>
+  <div class="section-heading"><h2>Our Story</h2><p>Rooted in sisterhood. Growing through the years.</p><div class="pearl-divider" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div></div>
   <p>Our journey began in Spring 1990 at Alpha Rho Chapter. Through the years, thirty-four women have shared milestones, laughter, service, celebrations, and a bond that continues to bring us together. This space honors where we began and the memories we continue to create.</p>
   <div class="script">Sincere &amp; Rare</div>
  </div>
 </section>
 
 <section class="section" id="gallery">
- <div class="section-heading"><h2>Our Sisterhood Through the Years</h2><p>A few favorite moments from the photo collection</p></div>
+ <div class="section-heading"><h2>Our Sisterhood Through the Years</h2><p>A few favorite moments from the photo collection</p><div class="pearl-divider" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div></div>
  <div class="gallery-strip">
   <img src="assets/sisterhood-green-line.png" alt="Sisters in green jackets">
   <img src="assets/sisterhood-celebration.png" alt="Sisters celebrating together">
@@ -120,7 +142,7 @@ footer{background:var(--green);color:#f8e4ec;text-align:center;padding:32px 20px
 </section>
 
 <section class="section" id="sisters">
- <div class="section-heading"><h2>Meet the 34</h2><p>Thirty-four women. One sisterhood.</p></div>
+ <div class="section-heading"><h2>Meet the 34</h2><p>Thirty-four women. One sisterhood.</p><div class="pearl-divider" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div></div>
  <div class="cards">
   <article class="card"><div class="symbol">♡</div><h3>Our Line Sisters</h3><p>A dedicated space to celebrate each member and her story.</p><button class="btn" data-login>Member Access</button></article>
   <article class="card"><div class="symbol">✧</div><h3>Our Milestones</h3><p>Honoring the memories and accomplishments we've shared.</p><a class="btn" href="#memories">Explore Memories</a></article>
@@ -129,7 +151,7 @@ footer{background:var(--green);color:#f8e4ec;text-align:center;padding:32px 20px
 </section>
 
 <section class="section" id="details">
- <div class="section-heading"><h2>Reunion 2027</h2><p>Washington, D.C. · June 17–20, 2027</p></div>
+ <div class="section-heading"><h2>Reunion 2027</h2><p>Washington, D.C. · August 12–15, 2027</p></div>
  <div class="cards">
   <article class="card"><div class="symbol">✦</div><h3>Reconnect</h3><p>Come together to celebrate 37 years of sisterhood.</p></article>
   <article class="card"><div class="symbol">♡</div><h3>Celebrate</h3><p>Share stories, honor our journey, and make new memories.</p></article>
@@ -150,7 +172,7 @@ footer{background:var(--green);color:#f8e4ec;text-align:center;padding:32px 20px
 <div class="modal" id="loginModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
  <div class="modal-panel"><button class="close" id="loginClose" aria-label="Close">×</button>
   <h2 id="modalTitle">Sisters Only</h2>
-  <p>The private sister area is planned for member profiles, announcements, reunion documents, and private photographs.</p>
+  <p>The private sister area is being prepared for member profiles, announcements, reunion documents, and private photographs.</p>
   <div class="notice"><strong>Member security setup still needed.</strong><br>This starter website does not collect or store passwords. Before launch, connect a secure members system (such as Wix Members Area) and approve access for line sisters.</div>
   <p style="margin-bottom:0"><a href="#reunion" class="btn" id="modalDone">View Reunion Details</a></p>
  </div>
@@ -164,11 +186,13 @@ function restart(){clearInterval(timer);timer=setInterval(()=>show(current+1),48
 document.getElementById('prev').onclick=()=>{show(current-1);restart()};
 document.getElementById('next').onclick=()=>{show(current+1);restart()};
 dots.forEach(d=>d.addEventListener('click',restart));show(0);restart();
-const target=new Date('2027-06-17T00:00:00-04:00').getTime();
+// Reunion begins Thursday, August 12, 2027 at midnight Eastern Daylight Time.
+const target=new Date('2027-08-12T00:00:00-04:00').getTime();
 function countdown(){let diff=target-Date.now();if(diff<0)diff=0;const vals={days:Math.floor(diff/86400000),hours:Math.floor(diff%86400000/3600000),minutes:Math.floor(diff%3600000/60000),seconds:Math.floor(diff%60000/1000)};Object.entries(vals).forEach(([k,v])=>document.getElementById(k).textContent=String(v).padStart(2,'0'))}
 countdown();setInterval(countdown,1000);
 const modal=document.getElementById('loginModal');function openLogin(){modal.classList.add('open')}function closeLogin(){modal.classList.remove('open')}
 document.getElementById('loginOpen').onclick=openLogin;document.getElementById('loginClose').onclick=closeLogin;document.getElementById('modalDone').onclick=closeLogin;
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&modal.classList.contains('open'))closeLogin()});
 document.querySelectorAll('[data-login]').forEach(b=>b.addEventListener('click',openLogin));modal.addEventListener('click',e=>{if(e.target===modal)closeLogin()});
 document.getElementById('menuBtn').onclick=()=>document.getElementById('navlinks').classList.toggle('show');
 document.querySelectorAll('.navlinks a').forEach(a=>a.addEventListener('click',()=>document.getElementById('navlinks').classList.remove('show')));
