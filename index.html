@@ -84,8 +84,13 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--gold2);outline-offs
 .section-heading:after{content:"🌹  ·  ❧  ·  🌹";display:block;margin:15px auto 0;color:#b58a2d;font-size:1rem;letter-spacing:.18em}
 .pearl-divider{gap:7px}
 .pearl-divider span{width:10px;height:10px;background:radial-gradient(circle at 28% 22%,#fff 0 18%,#fff8fa 30%,#e7cbd4 68%,#b99aa5 100%);box-shadow:0 1px 4px #6d4a5566,0 0 5px #fff}
-.gallery-strip{position:relative}
-.gallery-strip img{background:#f8e7ed;outline:1px solid #f5e4b7;outline-offset:2px}
+.gallery-strip{position:relative;padding:8px;background:linear-gradient(135deg,#fffafc,#f8e7ed 48%,#edf4ec);border:1px solid #ead8b2;border-radius:22px;box-shadow:inset 0 0 0 5px #fff9,0 8px 24px #c9a34a22}
+.gallery-strip img{background:#f8e7ed;outline:1px solid #f5e4b7;outline-offset:2px;box-shadow:0 5px 16px #6b4b3922,0 0 0 3px #fff9}
+.slider{box-shadow:0 12px 36px #6a3a3a22,0 0 0 5px #fff8,0 0 0 7px #ead9b2,0 0 26px #d6b15d55}
+.slider:after{content:"🌹  ❧";position:absolute;right:15px;top:12px;z-index:3;pointer-events:none;font-size:1rem;letter-spacing:.08em;opacity:.9;text-shadow:0 1px 3px #fff}
+.gallery-strip:before,.gallery-strip:after{position:absolute;z-index:1;pointer-events:none;color:#0b654055;font-size:1.7rem;line-height:1}
+.gallery-strip:before{content:"❧";left:-5px;top:-17px;transform:rotate(-25deg)}
+.gallery-strip:after{content:"❧";right:-5px;bottom:-17px;transform:rotate(155deg)}
 .card .symbol{text-shadow:0 1px 0 #fff,0 0 10px #e879a055}
 footer{position:relative;overflow:hidden}
 footer:before{content:"❧  🌹  ❧";display:block;color:#f3d8a0;font-size:1.15rem;letter-spacing:.35em;margin-bottom:12px}
